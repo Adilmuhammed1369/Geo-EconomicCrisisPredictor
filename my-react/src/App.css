@@ -1,0 +1,92 @@
+.app {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background: transparent;
+  min-height: 100vh;
+  color: #e0e0e0;
+}
+
+/* Light Mode */
+.app[data-theme="light"] {
+  background: linear-gradient(135deg, #f8f9fa 0%, #f0f0f0 100%);
+  color: #111827;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.header-content > div {
+  flex: 1;
+  text-align: center;
+}
+
+.theme-toggle {
+  padding: 0.75rem 1.5rem;
+  border: 2px solid #00ffff;
+  background: transparent;
+  color: #00ffff;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+  white-space: nowrap;
+}
+
+.theme-toggle:hover {
+  background: rgba(0, 255, 255, 0.1);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 255, 255, 0.3);
+}
+
+/* Light Mode Toggle */
+.app[data-theme="light"] .theme-toggle {
+  border-color: #dc2626;
+  color: #dc2626;
+}
+
+.app[data-theme="light"] .theme-toggle:hover {
+  background: rgba(220, 38, 38, 0.1);
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #00ffff;
+  text-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+}
+
+/* Light Mode Header */
+.app[data-theme="light"] header h1 {
+  color: #dc2626;
+  text-shadow: none;
+}
+
+header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  color: #b0b0b0;
+}
+
+/* Light Mode Header Text */
+.app[data-theme="light"] header p {
+  color: #6b7280;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}

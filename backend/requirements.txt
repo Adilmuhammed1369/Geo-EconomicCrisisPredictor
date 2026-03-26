@@ -1,0 +1,7 @@
+
+fastapi
+uvicorn
+requests
+yfinance
+pandas
+wbgapi  # World Bank API client (free, no key needed)
